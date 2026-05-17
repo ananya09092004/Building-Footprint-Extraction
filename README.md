@@ -7,7 +7,7 @@ This project processes satellite images, generates segmentation masks, trains a 
 
 ---
 
-# 📌 Project Overview
+# Project Overview
 
 Building footprint extraction is an important Computer Vision + Remote Sensing task used in:
 
@@ -23,7 +23,7 @@ The model learns to identify building regions from satellite images and generate
 
 ---
 
-# 🚀 Features
+# Features
 
 * Satellite image preprocessing
 * Building mask generation from annotations
@@ -38,7 +38,7 @@ The model learns to identify building regions from satellite images and generate
 
 ---
 
-# 🧠 Tech Stack
+# Tech Stack
 
 ## Languages & Libraries
 
@@ -60,7 +60,7 @@ The model learns to identify building regions from satellite images and generate
 
 ---
 
-# 📂 Project Structure
+# Project Structure
 
 ```bash
 building_tax_project/
@@ -82,9 +82,9 @@ building_tax_project/
 
 ---
 
-# 🔄 Workflow
+# Workflow
 
-## 1️⃣ Dataset Preparation
+## Dataset Preparation
 
 * Satellite images are resized to `256x256`
 * Dataset is divided into:
@@ -95,7 +95,7 @@ building_tax_project/
 
 ---
 
-## 2️⃣ Annotation to Mask Conversion
+## Annotation to Mask Conversion
 
 LabelMe polygon annotations are converted into binary masks using OpenCV.
 
@@ -103,7 +103,7 @@ Each building polygon is filled to create segmentation masks.
 
 ---
 
-## 3️⃣ Model Architecture
+## Model Architecture
 
 The project uses a custom Residual U-Net inspired architecture:
 
@@ -126,7 +126,7 @@ The project uses a custom Residual U-Net inspired architecture:
 
 ---
 
-# 🏗️ Model Training
+# Model Training
 
 ## Loss Function
 
@@ -149,7 +149,7 @@ This improves segmentation quality for small building regions.
 
 ---
 
-# 📊 Evaluation Metrics
+# Evaluation Metrics
 
 The model is evaluated using:
 
@@ -160,7 +160,7 @@ The model is evaluated using:
 
 ---
 
-# 🔍 Prediction Pipeline
+# Prediction Pipeline
 
 The trained model:
 
@@ -174,7 +174,7 @@ The trained model:
 
 ---
 
-# 🖼️ Output Visualizations
+# Output Visualizations
 
 The notebook generates:
 
@@ -186,7 +186,7 @@ The notebook generates:
 
 ---
 
-# ⚙️ Installation
+# Installation
 
 ## Clone Repository
 
@@ -203,7 +203,7 @@ pip install tensorflow opencv-python numpy matplotlib scikit-learn
 
 ---
 
-# ▶️ Run Project
+# Run Project
 
 Open the notebook:
 
@@ -215,7 +215,7 @@ or use Google Colab.
 
 ---
 
-# 📈 Future Improvements
+# Future Improvements
 
 * Deploy as Web Application
 * Real-time Satellite Analysis
@@ -228,7 +228,7 @@ or use Google Colab.
 
 ---
 
-# 💡 Learning Outcomes
+# Learning Outcomes
 
 This project demonstrates:
 
@@ -241,7 +241,7 @@ This project demonstrates:
 
 ---
 
-# 👩‍💻 Author
+# Author
 
 Ananya Jindal
 
